@@ -59,6 +59,7 @@ This is why I'm personally very interested to see if better GC can be done for E
 
 ## Tip
 分享一个golang UT coverage的command alias, 它会跑当前目录下所有的testcase并生成一个带有coverage的html并打开，写UT的时候非常handy.
-    go test -c -coverpkg=. -o /tmp/example -tags test && /tmp/example -test.coverprofile=/tmp/profile && go tool cover -html /tmp/profile -o /tmp/profile.html && open /tmp/profile.html
+
+`go test -c -coverpkg=. -o /tmp/example -tags test && /tmp/example -test.coverprofile=/tmp/profile && go tool cover -html /tmp/profile -o /tmp/profile.html && open /tmp/profile.html`
 
 ## Share
