@@ -63,3 +63,5 @@ This is why I'm personally very interested to see if better GC can be done for E
 `go test -c -coverpkg=. -o /tmp/example -tags test && /tmp/example -test.coverprofile=/tmp/profile && go tool cover -html /tmp/profile -o /tmp/profile.html && open /tmp/profile.html`
 
 ## Share
+https://www.infoq.cn/article/qzrGhlzq_HikN10xC5jC
+聊到了学习Go时需要扭转的几个思维. 对于长期活在java c#世界中的人来说可能非常有意思.
